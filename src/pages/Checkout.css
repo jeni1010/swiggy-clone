@@ -1,0 +1,319 @@
+.checkout-container {
+  padding: 40px 0;
+  min-height: 100vh;
+  background: var(--off-white);
+}
+
+.checkout-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+}
+
+.checkout-form-section {
+  background: var(--white);
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.checkout-form-section h1 {
+  color: var(--dark-gray);
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.form-section {
+  margin-bottom: 30px;
+  padding-bottom: 25px;
+  border-bottom: 1px solid var(--lighter-gray);
+}
+
+.form-section h3 {
+  color: var(--primary-orange);
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.address-input {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.payment-options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.payment-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+  border: 2px solid var(--lighter-gray);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.payment-option:hover {
+  border-color: var(--primary-orange);
+}
+
+.payment-option input[type="radio"] {
+  margin: 0;
+}
+
+.payment-option span {
+  font-weight: 500;
+  color: var(--dark-gray);
+}
+
+.payment-option input[type="radio"]:checked + span {
+  color: var(--primary-orange);
+}
+
+.payment-option input[type="radio"]:checked ~ span {
+  color: var(--primary-orange);
+}
+
+.place-order-btn {
+  width: 100%;
+  padding: 15px;
+  font-size: 1.1rem;
+  margin-top: 20px;
+}
+
+.place-order-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.order-summary {
+  background: var(--white);
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  height: fit-content;
+  position: sticky;
+  top: 100px;
+}
+
+.order-summary h3 {
+  color: var(--primary-orange);
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.restaurant-info {
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid var(--lighter-gray);
+}
+
+.restaurant-info h4 {
+  color: var(--dark-gray);
+  margin-bottom: 5px;
+}
+
+.restaurant-info p {
+  color: var(--light-gray);
+  font-size: 0.9rem;
+}
+
+.order-items {
+  margin-bottom: 20px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.order-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--lighter-gray);
+}
+
+.order-item:last-child {
+  border-bottom: none;
+}
+
+.item-name {
+  color: var(--dark-gray);
+}
+
+.item-price {
+  color: var(--primary-orange);
+  font-weight: 600;
+}
+
+.price-breakdown {
+  margin-top: 20px;
+}
+
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  color: var(--medium-gray);
+}
+
+.price-row.total {
+  font-weight: bold;
+  color: var(--primary-orange);
+  font-size: 1.1rem;
+  margin-top: 10px;
+}
+
+.price-divider {
+  height: 1px;
+  background: var(--lighter-gray);
+  margin: 15px 0;
+}
+
+.error-message {
+  background: rgba(239, 68, 68, 0.1);
+  color: var(--error);
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: 1px solid var(--error);
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+@media (max-width: 968px) {
+  .checkout-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  
+  .order-summary {
+    position: static;
+  }
+}
+/* Add to Checkout.css */
+.offers-section {
+  margin: 20px 0;
+}
+
+.offer-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.offer-input input {
+  flex: 1;
+}
+
+.applied-offer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  background: #f0fff0;
+  border: 2px solid #00a650;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.available-offers {
+  margin-top: 25px;
+}
+
+.available-offers h5 {
+  margin-bottom: 15px;
+  color: #333;
+  font-size: 18px;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 10px;
+}
+
+.offer-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  margin: 15px 0;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  background: white;
+  transition: all 0.3s ease;
+}
+
+.offer-card:hover {
+  border-color: #667eea;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.offer-info {
+  flex: 1;
+}
+
+.offer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.offer-header strong {
+  color: #667eea;
+  font-size: 18px;
+}
+
+.claimed-badge {
+  background: #00a650;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.offer-info p {
+  margin: 8px 0;
+  color: #666;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.offer-info small {
+  color: #888;
+  font-size: 12px;
+}
+
+.offer-actions {
+  margin-left: 20px;
+}
+
+.btn-small {
+  padding: 8px 16px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid #ddd;
+  color: #666;
+  padding: 8px 16px;
+}
+
+.btn-outline:hover {
+  background: #f5f5f5;
+}
+
+.price-row.discount {
+  color: #00a650;
+  font-weight: bold;
+  font-size: 16px;
+}

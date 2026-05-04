@@ -1,0 +1,135 @@
+.careers {
+  padding: 40px 0;
+}
+
+.careers-intro {
+  text-align: center;
+  margin-bottom: 50px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.careers-intro h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.benefits {
+  margin-bottom: 50px;
+}
+
+.benefits h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.benefit-item {
+  text-align: center;
+  padding: 30px 20px;
+  background: #f8f9fa;
+  border-radius: 10px;
+}
+
+.benefit-icon {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.benefit-item h3 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.benefit-item p {
+  color: #666;
+}
+
+.job-openings {
+  margin-bottom: 50px;
+}
+
+.job-openings h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.jobs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.job-card {
+  padding: 25px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  border: 1px solid #eee;
+}
+
+.job-card h3 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.job-meta {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.job-type, .job-location {
+  padding: 5px 10px;
+  background: #f8f9fa;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  color: #666;
+}
+
+.job-description {
+  color: #555;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.btn-secondary {
+  background: #6c757d;
+  color: white;
+}
+
+.btn-secondary:hover {
+  background: #5a6268;
+}
+
+.cta-section {
+  text-align: center;
+  padding: 40px;
+  background: #f8f9fa;
+  border-radius: 10px;
+}
+
+.cta-section h2 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.cta-section p {
+  margin-bottom: 20px;
+  color: #666;
+}
+
+@media (max-width: 768px) {
+  .benefits-grid,
+  .jobs-grid {
+    grid-template-columns: 1fr;
+  }
+}
